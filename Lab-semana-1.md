@@ -1,3 +1,8 @@
+Integrantes:
+Jose Luis Tovar
+Diego Alejandro Prado
+Daniel Barco López
+
 Definiciones:
 Objetos: Tipos más específicos de una clase. 
 
@@ -15,3 +20,10 @@ Herencia: Tipo de método especial que se ejecuta automáticamente cuando se cre
 
 Constructor: Palabra clave que indica que se está creando un nuevo objeto. 
 
+https://drive.google.com/file/d/18kS14ml-s7aq61HB886tE9s-NGW9A_dg/view?usp=sharing
+
+https://drive.google.com/file/d/1SlX-MQAEB_aHBOKu5yFnNMRVNmEV3aVx/view?usp=sharing
+
+https://drive.google.com/file/d/16cPYTY7cQn0knXuLKQbhM1F6oTimf8qv/view?usp=sharing
+
+https://drive.google.com/file/d/1zt9Ow5ASf2HIYF8DjQgLf9I0GIMGMn7U/view?usp=sharing
