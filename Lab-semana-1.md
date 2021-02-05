@@ -12,6 +12,8 @@ Daniel Barco López
 
 Objetos: Tipos más específicos de una clase. 
 
+Datos: Objeto de la clase.
+
 Atributos / Propiedades: Plantilla que define la esencia de un objeto, como su apariencia, sus características y su movimiento. 
 
 “Public class”: Clase más genérica y global de un grupo de clases.
