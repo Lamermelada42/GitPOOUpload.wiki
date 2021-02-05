@@ -1,6 +1,5 @@
 ### Integrantes:
 
-***
 
 Jose Luis Tovar
 Diego Alejandro Prado
@@ -10,7 +9,6 @@ Daniel Barco López
 
 ### Definiciones:
 
-***
 
 Objetos: Tipos más específicos de una clase. 
 
@@ -28,9 +26,10 @@ Herencia: Tipo de método especial que se ejecuta automáticamente cuando se cre
 
 Constructor: Palabra clave que indica que se está creando un nuevo objeto. 
 
+***
+
 ### Pantallazos:
 
-***
 
 https://drive.google.com/file/d/18kS14ml-s7aq61HB886tE9s-NGW9A_dg/view?usp=sharing
 
