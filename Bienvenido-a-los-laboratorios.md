@@ -15,8 +15,14 @@ Diego Prado
 
 ***
 
-PROJECT TITLE: Juego Pizza Laboratorio.
+## PROJECT TITLE: 
+
+
+Juego Pizza Laboratorio.
 
 ***
 
-## PURPOSE OF PROYECT: Aprender el funcionamiento básico de la POO.
+## PURPOSE OF PROYECT: 
+
+
+Aprender el funcionamiento básico de la POO.
