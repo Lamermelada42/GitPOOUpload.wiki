@@ -1,10 +1,17 @@
-Integrantes:
+### Integrantes:
+
+***
 
 Jose Luis Tovar
 Diego Alejandro Prado
 Daniel Barco López
 
-Definiciones:
+***
+
+### Definiciones:
+
+***
+
 Objetos: Tipos más específicos de una clase. 
 
 Atributos / Propiedades: Plantilla que define la esencia de un objeto, como su apariencia, sus características y su movimiento. 
@@ -20,6 +27,10 @@ El comportamiento de cada instancia está determinado por el código fuente de s
 Herencia: Tipo de método especial que se ejecuta automáticamente cuando se crea una nueva instancia de la clase. 
 
 Constructor: Palabra clave que indica que se está creando un nuevo objeto. 
+
+### Pantallazos:
+
+***
 
 https://drive.google.com/file/d/18kS14ml-s7aq61HB886tE9s-NGW9A_dg/view?usp=sharing
 
