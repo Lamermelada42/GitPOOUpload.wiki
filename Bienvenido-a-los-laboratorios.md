@@ -5,13 +5,16 @@
 ## AUTHORS:
 
 
-Daniel Barco López
-Jose Luis Tovar
+Daniel Barco López,
+Jose Luis Tovar y
 Diego Prado
 
 ***
 
-## VERSION: 0.1
+## VERSION: 
+
+
+0.1
 
 ***
 
